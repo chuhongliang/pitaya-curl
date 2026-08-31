@@ -1,0 +1,17 @@
+# Go build and test artifacts
+*.exe
+*.test
+*_test.go
+*.out
+coverage.*
+
+# Local runtime data
+bin/
+dist/
+tmp/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
